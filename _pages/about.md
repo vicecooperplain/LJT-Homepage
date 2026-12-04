@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year **Ph.D. candidate in Computer Science** at the [Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk), where I am a member of the HKUST NLP Group advised by Prof. Junxian He. I received my **B.Eng.** from Shanghai Jiao Tong University (SJTU) in June 2024.
+I am a first-year **Ph.D. candidate in Computer Science** at the Hong Kong University of Science and Technology (HKUST), where I am a member of the HKUST NLP Group advised by Prof. Junxian He. I received my **B.Eng.** from Shanghai Jiao Tong University (SJTU) in June 2024.
 
 My research focuses on natural language processing and machine learning. My research interests include **LLM reasoning and reinforcement learning**, **hallucination in vision-language models (VLMs)**, and **LLM truthfulness and interpretability**.
 
